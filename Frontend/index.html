@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>FarmWell Login & Dashboard</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ===== LOGIN PAGE ===== -->
+  <div id="loginPage" class="loginBody">
+    <div class="loginContainer">
+      <h2 class="loginTitle">FarmWell Login</h2>
+
+      <label>Username:</label>
+      <input type="text" id="loginName" placeholder="Enter your name" />
+
+      <label>Password:</label>
+      <input type="password" id="loginPass" placeholder="Enter password" />
+
+      <button id="loginBtn" class="btn btn-primary">Login</button>
+    </div>
+  </div>
+
+  <!-- ===== DASHBOARD PAGE ===== -->
+  <div id="dashboardPage" class="dashboardPage" style="display:none;">
+
+    <div class="topBar">
+      <div class="logoWrapper">
+        <img src="https://i.imgur.com/3ZQ3Z9J.png" class="logoImage" />
+        <div class="companyText">Farm Well Company</div>
+      </div>
+      <div class="helloUser">Hello, <span id="userDisplay"></span></div>
+    </div>
+
+    <header class="dashboardHeader">
+      <h1>Farm Wellbeing Assistant</h1>
+      <p>Supporting sustainable farming through smart insights and care.</p>
+
+      <div class="globalVoiceControls">
+        <label for="globalLang">Language:</label>
+        <select id="globalLang">
+          <option value="en-US">English</option>
+          <option value="kn-IN">Kannada</option>
+          <option value="te-IN">Telugu</option>
+          <option value="mr-IN">Marathi</option>
+        </select>
+
+        <label for="globalGender">Voice:</label>
+        <select id="globalGender">
+          <option value="female">Female</option>
+          <option value="male">Male</option>
+        </select>
+      </div>
+    </header>
+
+    <main>
+      <section class="cards">
+        <div class="card">
+          <h3>Soil Moisture</h3>
+          <p><span id="soilMoistureValue">--</span>%</p>
+        </div>
+        <div class="card">
+          <h3>Irrigation Status</h3>
+          <p id="irrigationStatus">--</p>
+        </div>
+        <div class="card">
+          <h3>Visiting / Week Avg</h3>
+          <p id="visitingAvg">--</p>
+        </div>
+      </section>
+
+      <section class="microActions">
+        <h2>Verified Micro-Actions</h2>
+        <ul id="actionsList"></ul>
+      </section>
+
+      <section class="dailyReport">
+        <h2>Daily Plant Growth Report</h2>
+        <p id="growthReportText" class="localizedText"></p>
+
+        <div class="voiceControls">
+          <button id="generateGrowthBtn" class="btn btn-secondary">Generate Voice</button>
+          <div class="selectNote">(Select the language you prefer)</div>
+        </div>
+
+        <p id="growthReportMessage" class="messageText"></p>
+      </section>
+
+      <section class="pestReport">
+        <h2>Pesticide Side-Effects Report</h2>
+        <p id="pestReportText" class="localizedText"></p>
+
+        <div class="voiceControls">
+          <button id="generatePestBtn" class="btn btn-secondary">Generate Voice</button>
+          <div class="selectNote">(Select the language you prefer)</div>
+        </div>
+
+        <p id="pestReportMessage" class="messageText"></p>
+      </section>
+    </main>
+
+    <footer class="dashboardFooter">
+      <small>© 2025 Farm Wellbeing Assistant</small>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
